@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+/* =================================
+   1. DESIGN SYSTEM
+================================= */
+
+:root {
+  --color-primary: #234638;
+  --color-primary-dark: #183529;
+  --color-secondary: #d7b982;
+  --color-background: #f8f7f2;
+  --color-surface: #ffffff;
+  --color-heading: #24332b;
+  --color-text: #606a63;
+  --color-muted: #929b94;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+  --font-khmer: "Noto Sans Khmer", sans-serif;
+}
+
+/* =================================
+   2. BASE STYLES
+================================= */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--color-background);
+    color: var(--color-heading);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[lang="km"] body {
+    font-family: var(--font-khmer), sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  body[data-language="km"] h1,
+  body[data-language="km"] h2,
+  body[data-language="km"] h3,
+  body[data-language="km"] h4 {
+    font-family: var(--font-khmer), sans-serif;
+  }
+
+  p {
+    color: var(--color-text);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* =================================
+   3. CUSTOM COMPONENTS
+================================= */
+
+@layer components {
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: 6px;
+    background: var(--color-primary);
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    color: var(--color-primary);
+    font-weight: 600;
+    transition: 0.3s ease;
+  }
+
+  .btn-outline:hover {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  .container {
+    width: min(100% - 40px, 1280px);
+    margin-inline: auto;
+  }
+
+  .section-padding {
+    padding-block: 90px;
+  }
+
+  .section-label {
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+}
+
+/* =================================
+   4. SCROLLBAR
+================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+/* =================================
+   5. RESPONSIVE
+================================= */
+
+@media (max-width: 1024px) {
+  .section-padding {
+    padding-block: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding-block: 55px;
+  }
+
+  .container {
+    width: min(100% - 32px, 1280px);
+  }
+}
+
+@media (max-width: 480px) {
+  .section-padding {
+    padding-block: 45px;
+  }
+
+  .container {
+    width: min(100% - 28px, 1280px);
+  }
+}
+
+/* =================================
+   6. ACCESSIBILITY
+================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
