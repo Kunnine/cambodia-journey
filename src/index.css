@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 /* =================================
@@ -31,17 +32,22 @@
   }
 
   html {
+    width: 100%;
     scroll-behavior: smooth;
     scroll-padding-top: 90px;
+    -webkit-text-size-adjust: 100%;
   }
 
   body {
     margin: 0;
+    width: 100%;
+    min-width: 320px;
     font-family: var(--font-body);
     background: var(--color-background);
     color: var(--color-heading);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   html[lang="km"] body {
@@ -71,6 +77,7 @@
   img {
     display: block;
     max-width: 100%;
+    height: auto;
     object-fit: cover;
   }
 
@@ -203,7 +210,9 @@
 
 a:focus-visible,
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
   outline: 3px solid var(--color-secondary);
   outline-offset: 3px;
 }
@@ -212,6 +221,10 @@ input:focus-visible {
   background: var(--color-primary);
   color: white;
 }
+
+/* =================================
+   7. REDUCED MOTION
+================================= */
 
 @media (prefers-reduced-motion: reduce) {
   *,
