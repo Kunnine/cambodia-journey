@@ -8,7 +8,7 @@ const destinations = [
     description:
       "Discover the magnificent Angkor temples and ancient Khmer civilization.",
     descriptionKm: "ស្វែងយល់ពីប្រាសាទអង្គរដ៏អស្ចារ្យ និងអរិយធម៌ខ្មែរបុរាណ។",
-    image: "/public/images/Siem-Reap.jpg",
+    image: "/images/Siem-Reap.jpg",
     introduction:
       "Siem Reap is the gateway to the magnificent Angkor Archaeological Park, home to the world-famous Angkor Wat temple. Discover ancient Khmer architecture, traditional markets, and the unique charm of Cambodian culture.",
     introductionKm:
@@ -57,7 +57,7 @@ const destinations = [
       "Experience the vibrant capital, royal architecture, and local life.",
     descriptionKm:
       "ស្វែងយល់ពីរាជធានីដ៏រស់រវើក ស្ថាបត្យកម្មរាជវាំង និងជីវភាពក្នុងតំបន់។",
-    image: "/public/images/phnom-penh.jpg",
+    image: "/images/phnom-penh.jpg",
     introduction:
       "Phnom Penh is Cambodia's lively capital, where historic landmarks meet modern city life. Explore the Royal Palace, discover the National Museum, and enjoy the atmosphere along the Mekong River.",
     introductionKm:
@@ -108,7 +108,7 @@ const destinations = [
       "Enjoy peaceful riverside views, green landscapes, and local charm.",
     descriptionKm:
       "រីករាយជាមួយទេសភាពមាត់ទន្លេ ធម្មជាតិបៃតង និងភាពទាក់ទាញក្នុងតំបន់។",
-    image: "/public/images/kampot.jpg",
+    image: "/images/kampot.jpg",
     introduction:
       "Kampot is a peaceful riverside town known for its beautiful countryside, pepper plantations, and relaxed atmosphere. It is a wonderful place to enjoy nature and explore the nearby Bokor mountains.",
     introductionKm:
@@ -157,7 +157,7 @@ const destinations = [
       "Escape to tropical beaches, turquoise water, and island adventures.",
     descriptionKm: "សម្រាកលំហែកាយនៅឆ្នេរខ្សាច់ស និងទឹកសមុទ្រខៀវស្រងាត់។",
     image:
-      "/public/images/PSHN.jpg",
+      "/images/PSHN.jpg",
     introduction:
       "Koh Rong is a tropical island destination famous for its white sandy beaches, clear blue water, and relaxed island atmosphere. Visitors can enjoy beach activities, explore nature, and experience beautiful sunsets.",
     introductionKm:

@@ -14,7 +14,7 @@ const articles = [
     excerptKm:
       "ស្វែងយល់ពីសម្រស់អង្គរវត្ត ដែលជាប្រាសាទដ៏អស្ចារ្យមួយក្នុងពិភពលោក និងរបៀបរៀបចំដំណើរកម្សាន្តរបស់អ្នក។",
     image:
-      "/public/images/Ankorwat.jpg",
+      "/images/Ankorwat.jpg",
   },
   {
     id: "cambodian-food-guide",
@@ -48,7 +48,7 @@ const articles = [
     excerptKm:
       "ស្វែងយល់ពីរបៀបរស់នៅដ៏ពិសេសរបស់សហគមន៍ដែលរស់នៅជុំវិញបឹងទឹកសាបដ៏ធំបំផុតនៅអាស៊ីអាគ្នេយ៍។",
     image:
-      "/public/images/Tonle-Sap.jpg",
+      "/images/Tonle-Sap.jpg",
   },
   {
     id: "khmer-culture-traditions",
@@ -65,7 +65,7 @@ const articles = [
     excerptKm:
       "ស្វែងយល់អំពីទំនៀមទម្លាប់ ពិធីបុណ្យប្រពៃណី និងតម្លៃវប្បធម៌របស់ប្រជាជនខ្មែរ។",
     image:
-      "/public/images/king.jpg",
+      "/images/king.jpg",
   },
   {
     id: "kampot-travel-guide",
@@ -82,7 +82,7 @@ const articles = [
     excerptKm:
       "ស្វែងយល់ពីបរិយាកាសមាត់ទន្លេ ទេសភាពជនបទ កសិដ្ឋានម្រេច និងតំបន់ទេសចរណ៍ជុំវិញក្រុងកំពត។",
     image:
-      "/public/images/kampot-home.jpg",
+      "/images/kampot-home.jpg",
   },
   {
     id: "koh-rong-island",
@@ -99,7 +99,7 @@ const articles = [
     excerptKm:
       "ស្វែងយល់ពីឆ្នេរខ្សាច់សក្បុស ទឹកសមុទ្រថ្លាខៀវ និងបទពិសោធន៍សម្រាកលំហែកាយនៅកោះរ៉ុង។",
     image:
-      "/public/images/koh-rong.jpg",
+      "/images/koh-rong.jpg",
   },
 ];
 
