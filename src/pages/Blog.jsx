@@ -75,13 +75,12 @@ function Blog() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-25"
           style={{
-            backgroundImage:
-              "url('https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1800&q=85')",
+            backgroundImage: "url('/images/cambodia-journey.jpg')",
           }}
         />
 
         {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#183529]/70 to-[#183529]" />
+        <div className="absolute inset-0 bg-gradient-to-b" />
 
         {/* Hero Content */}
         <div className="container relative z-10 max-w-3xl">

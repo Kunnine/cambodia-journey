@@ -42,7 +42,7 @@ function About() {
           <div className="relative">
             <div className="overflow-hidden rounded-lg">
               <img
-                src="/public/images/Ta_Prohm.jpg"
+                src="/images/Ta_Prohm.jpg"
                 alt="Cambodian ancient temple"
                 className="h-[450px] w-full object-cover transition duration-700 hover:scale-105 md:h-[550px]"
               />

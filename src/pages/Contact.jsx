@@ -122,7 +122,7 @@ function Contact() {
           }}
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#10271e]/95 to-[#183529]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r" />
 
         <div className="container relative z-10 py-24 text-center">
           <p className="mb-5 text-xs font-bold uppercase tracking-[4px] text-[#D7B982]">

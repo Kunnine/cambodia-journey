@@ -13,7 +13,7 @@ function Hero() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('/public/images/reasons-why-you-should-visit-Cambodia.jpg')",
+            "url('/images/reasons-why-you-should-visit-Cambodia.jpg')",
         }}
       />
 

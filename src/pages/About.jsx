@@ -51,11 +51,11 @@ function About() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-30"
           style={{
-            backgroundImage: "url('/public/images/ta.jpg')",
+            backgroundImage: "url('/images/ta.jpg')",
           }}
         />
 
-        <div className="absolute inset-0 bg-gradient-to-b from-[#183529]/60 to-[#183529]" />
+        <div className="absolute inset-0 bg-gradient-to-b" />
 
         <div className="container relative z-10 max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-[4px] text-[#D7B982]">
@@ -81,7 +81,7 @@ function About() {
         <div className="container grid items-center gap-12 lg:grid-cols-2">
           <div className="overflow-hidden rounded-2xl">
             <img
-              src="/public/images/Ta_Prohm.jpg"
+              src="/images/Ta_Prohm.jpg"
               alt="Beautiful Cambodian landscape"
               className="h-[350px] w-full object-cover md:h-[480px]"
               onError={(event) => {

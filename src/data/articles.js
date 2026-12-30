@@ -31,7 +31,7 @@ const articles = [
     excerptKm:
       "ពីអាម៉ុកត្រីរហូតដល់ឡុកឡាក់សាច់គោ ស្វែងយល់ពីម្ហូបឆ្ងាញ់ៗដែលធ្វើឱ្យម្ហូបខ្មែរមានលក្ខណៈពិសេស។",
     image:
-      "/public/images/Traditional-Cambodian-Dishes-To-Eat-Amok.jpg",
+      "images/Traditional-Cambodian-Dishes-To-Eat-Amok.jpg",
   },
   {
     id: "life-on-tonle-sap",
